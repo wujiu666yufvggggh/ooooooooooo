@@ -1,0 +1,12 @@
+{
+  "game": "minecraft",
+  "formatVersion": 1,
+  "versionId": "1.0.0",
+  "name": "1.20.1基础整合",
+  "summary": "1.20.1, Fabric 0.14.23",
+  "files": [],
+  "dependencies": {
+    "minecraft": "1.20.1",
+    "fabric-loader": "0.14.23"
+  }
+}
